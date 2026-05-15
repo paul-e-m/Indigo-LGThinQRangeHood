@@ -214,4 +214,4 @@ The plugin caches non-secret device metadata and selected ThinQ device IDs so In
 
 ## License
 
-No license has been selected yet. Add a license file before publishing the repository publicly.
+This project is licensed under the GNU General Public License version 3. See the repository `LICENSE` file for details.
