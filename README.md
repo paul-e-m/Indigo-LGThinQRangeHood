@@ -1,6 +1,6 @@
 # LG ThinQ Hood Indigo Plugin
 
-An Indigo plugin for controlling an LG ThinQ-connected range hood from Indigo.
+An Indigo plugin for controlling an LG ThinQ-connected range hood from Indigo Domotics (https://www.indigodomo.com/).
 
 ## Features
 
@@ -212,6 +212,3 @@ The LG ThinQ Personal Access Token is stored in Indigo plugin preferences. Treat
 
 The plugin caches non-secret device metadata and selected ThinQ device IDs so Indigo can populate dropdown menus and address the selected hood.
 
-## License
-
-No license has been selected yet. Add a license file before publishing the repository publicly.
