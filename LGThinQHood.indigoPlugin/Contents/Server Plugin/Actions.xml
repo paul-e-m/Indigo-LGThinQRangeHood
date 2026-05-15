@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<Actions>
+    <Action id="setFanSpeed" deviceFilter="self.lgRangeHood">
+        <Name>Set Hood Fan</Name>
+        <CallbackMethod>actionSetFanSpeed</CallbackMethod>
+        <ConfigUI>
+            <Field id="fanSpeed" type="menu" defaultValue="off" required="true">
+                <Label>Action</Label>
+                <List>
+                    <Option value="off">Set to Off</Option>
+                    <Option value="step1">Set to Step 1</Option>
+                    <Option value="step2">Set to Step 2</Option>
+                    <Option value="step3">Set to Step 3</Option>
+                    <Option value="step4">Set to Step 4</Option>
+                    <Option value="step5">Set to Step 5</Option>
+                </List>
+            </Field>
+        </ConfigUI>
+    </Action>
+    <Action id="setLightLevel" deviceFilter="self.lgRangeHood">
+        <Name>Set Hood Light</Name>
+        <CallbackMethod>actionSetLightLevel</CallbackMethod>
+        <ConfigUI>
+            <Field id="lightLevel" type="menu" defaultValue="off" required="true">
+                <Label>Action</Label>
+                <List>
+                    <Option value="off">Set to Off</Option>
+                    <Option value="low">Set to Low</Option>
+                    <Option value="high">Set to High</Option>
+                </List>
+            </Field>
+        </ConfigUI>
+    </Action>
+    <Action id="refreshStatus" deviceFilter="self.lgRangeHood">
+        <Name>Refresh Hood Status</Name>
+        <CallbackMethod>actionRefreshStatus</CallbackMethod>
+        <ConfigUI>
+            <Field id="note" type="label"><Label>This action refreshes hood status. Choose the Indigo device, then save the action.</Label></Field>
+        </ConfigUI>
+    </Action>
+</Actions>

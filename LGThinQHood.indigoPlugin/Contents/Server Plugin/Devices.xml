@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<Devices>
+    <Device type="custom" id="lgRangeHood" allowUserCreation="true">
+        <Name>LG ThinQ Range Hood</Name>
+        <ConfigUI>
+            <Field id="deviceId" type="menu" defaultValue="" required="true">
+                <Label>LG ThinQ Hood</Label>
+                <Description>Select the range hood discovered from the LG ThinQ account configured in the plugin settings.</Description>
+                <List class="self" filter="" method="listThinQHoodDevices" dynamicReload="true"/>
+            </Field>
+            <Field id="refreshDevices" type="button">
+                <Label>Refresh LG ThinQ Devices</Label>
+                <Title>Refresh Device List</Title>
+                <CallbackMethod>refreshDeviceListButton</CallbackMethod>
+            </Field>
+            <Field id="fanOffValue" type="textfield" hidden="true" defaultValue="0" required="true"><Label>Fan Off Raw Value</Label></Field>
+            <Field id="fanStep1Value" type="textfield" hidden="true" defaultValue="1" required="true"><Label>Fan Step 1 Raw Value</Label></Field>
+            <Field id="fanStep2Value" type="textfield" hidden="true" defaultValue="2" required="true"><Label>Fan Step 2 Raw Value</Label></Field>
+            <Field id="fanStep3Value" type="textfield" hidden="true" defaultValue="3" required="true"><Label>Fan Step 3 Raw Value</Label></Field>
+            <Field id="fanStep4Value" type="textfield" hidden="true" defaultValue="4" required="true"><Label>Fan Step 4 Raw Value</Label></Field>
+            <Field id="fanStep5Value" type="textfield" hidden="true" defaultValue="5" required="true"><Label>Fan Step 5 Raw Value</Label></Field>
+            <Field id="lightOffValue" type="textfield" hidden="true" defaultValue="0" required="true"><Label>Light Off Raw Value</Label></Field>
+            <Field id="lightLowValue" type="textfield" hidden="true" defaultValue="1" required="true"><Label>Light Low Raw Value</Label></Field>
+            <Field id="lightHighValue" type="textfield" hidden="true" defaultValue="2" required="true"><Label>Light High Raw Value</Label></Field>
+            <Field id="rangeHoodUiNote" type="label">
+                <Label>Use Indigo actions to control the range hood: Set Hood Fan and Set Hood Light.</Label>
+            </Field>
+        </ConfigUI>
+        <States>
+            <State id="fanSpeed"><ValueType>String</ValueType><TriggerLabel>Fan Speed</TriggerLabel><ControlPageLabel>Fan Speed</ControlPageLabel></State>
+            <State id="fanRaw"><ValueType>Integer</ValueType><TriggerLabel>Fan Raw Value</TriggerLabel><ControlPageLabel>Fan Raw</ControlPageLabel></State>
+            <State id="lightLevel"><ValueType>String</ValueType><TriggerLabel>Light Level</TriggerLabel><ControlPageLabel>Light Level</ControlPageLabel></State>
+            <State id="lightRaw"><ValueType>Integer</ValueType><TriggerLabel>Light Raw Value</TriggerLabel><ControlPageLabel>Light Raw</ControlPageLabel></State>
+            <State id="lastError"><ValueType>String</ValueType><TriggerLabel>Last Error</TriggerLabel><ControlPageLabel>Last Error</ControlPageLabel></State>
+        </States>
+    </Device>
+</Devices>

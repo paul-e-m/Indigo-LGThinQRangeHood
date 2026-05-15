@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<PluginConfig>
+    <Field id="accessToken" type="textfield" defaultValue="" required="true">
+        <Label>LG ThinQ Personal Access Token</Label>
+        <Description>Create a PAT from LG ThinQ Connect with device view, status view, and control scopes.</Description>
+    </Field>
+    <Field id="countryCode" type="textfield" defaultValue="CA" required="true">
+        <Label>Country Code</Label>
+        <Description>Two-letter LG ThinQ country code, for example CA or US.</Description>
+    </Field>
+    <Field id="clientId" type="textfield" defaultValue="" required="false" hidden="true">
+        <Label>Client ID</Label>
+        <Description>Optional UUID. Leave blank and the plugin will generate one and store it in plugin preferences.</Description>
+    </Field>
+    <Field id="debugLogging" type="checkbox" defaultValue="false">
+        <Label>Enable Debug Logging</Label>
+    </Field>
+    <Field id="devicesInfo" type="label">
+        <Label>After you save a valid token, create an Indigo device manually using the LG ThinQ Range Hood model.</Label>
+    </Field>
+</PluginConfig>

@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<MenuItems>
+    <MenuItem id="listDevices">
+        <Name>List LG ThinQ Devices in Event Log</Name>
+        <CallbackMethod>menuListDevices</CallbackMethod>
+    </MenuItem>
+</MenuItems>
